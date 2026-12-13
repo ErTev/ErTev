@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/header.gif" width="100%" alt="ErTev — Yazılım Geliştirici / Software Developer" />
+<img src="https://raw.githubusercontent.com/ErTev/ErTev/main/assets/header.gif" width="100%" alt="ErTev — Yazılım Geliştirici / Software Developer" />
 
-<img src="assets/typing-bilingual.gif" width="75%" alt="Türkçe ve İngilizce animasyonlu yazı / Animated interests" />
+<img src="https://raw.githubusercontent.com/ErTev/ErTev/main/assets/typing-bilingual.gif" width="75%" alt="Türkçe ve İngilizce animasyonlu yazı / Animated interests" />
 
 <a href="https://github.com/ErTev?tab=repositories"><img src="https://img.shields.io/badge/PROJELER%20%2F%20PROJECTS-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Projelerim" /></a>
 <img src="https://komarev.com/ghpvc/?username=ErTev&color=0891b2&style=for-the-badge&label=PROFILE+VIEWS" alt="Profil görüntülenmeleri" />
@@ -20,10 +20,10 @@
 
 ---
 
-## <img src="assets/section-about.gif" width="100%" alt="Hakkımda / About Me" />
+## <img src="https://raw.githubusercontent.com/ErTev/ErTev/main/assets/section-about.gif" width="100%" alt="Hakkımda / About Me" />
 
 <div align="center">
-<img src="assets/about-panel.gif" width="100%" alt="Ertuğrul Evliyaoğlu — Backend, Web, Mobile, AI and Data Analysis" />
+<img src="https://raw.githubusercontent.com/ErTev/ErTev/main/assets/about-panel.gif" width="100%" alt="Ertuğrul Evliyaoğlu — Backend, Web, Mobile, AI and Data Analysis" />
 </div>
 
 <details>
@@ -35,7 +35,7 @@
 
 </details>
 
-## <img src="assets/section-tech.gif" width="100%" alt="Teknolojiler ve Araçlar / Technologies & Tools" />
+## <img src="https://raw.githubusercontent.com/ErTev/ErTev/main/assets/section-tech.gif" width="100%" alt="Teknolojiler ve Araçlar / Technologies & Tools" />
 
 <div align="center">
 
@@ -51,49 +51,50 @@
 
 ---
 
-## <img src="assets/section-projects.gif" width="100%" alt="Proje Vitrini / Project Showcase" />
+## <img src="https://raw.githubusercontent.com/ErTev/ErTev/main/assets/section-projects.gif" width="100%" alt="Proje Vitrini / Project Showcase" />
 
 **TR:** Projeye gitmek için hareketli konsept görsellerine tıklayabilirsin.
 
 **EN:** Click the animated concept artwork to explore each project repository.
 
-<a href="https://github.com/ErTev/ANPR_Setup_v1.0.7-2"><img src="assets/anpr.gif" width="100%" alt="ANPR Plaka Tanıma Sistemi — Çevrimdışı Windows kurulum paketi" /></a>
+<a href="https://github.com/ErTev/ANPR_Setup_v1.0.7-2"><img src="https://raw.githubusercontent.com/ErTev/ErTev/main/assets/anpr.gif" width="100%" alt="ANPR Plaka Tanıma Sistemi — Çevrimdışı Windows kurulum paketi" /></a>
 
-<a href="https://github.com/ErTev/YuzVerilerindenDuyguAnalizi"><img src="assets/emotion.gif" width="100%" alt="Yüz Verilerinden Duygu Analizi — Yüz ifadelerinde sınıflandırma" /></a>
+<a href="https://github.com/ErTev/YuzVerilerindenDuyguAnalizi"><img src="https://raw.githubusercontent.com/ErTev/ErTev/main/assets/emotion.gif" width="100%" alt="Yüz Verilerinden Duygu Analizi — Yüz ifadelerinde sınıflandırma" /></a>
 
-<a href="https://github.com/ErTev/TankTespitProjesi"><img src="assets/tank.gif" width="100%" alt="Tank Tespit Projesi — Görüntü işleme çalışması" /></a>
+<a href="https://github.com/ErTev/TankTespitProjesi"><img src="https://raw.githubusercontent.com/ErTev/ErTev/main/assets/tank.gif" width="100%" alt="Tank Tespit Projesi — Görüntü işleme çalışması" /></a>
 
-<a href="https://github.com/ErTev/turkish-fake-news-detection"><img src="assets/news.gif" width="100%" alt="Turkish Fake News Detection — Türkçe haber sınıflandırma" /></a>
+<a href="https://github.com/ErTev/turkish-fake-news-detection"><img src="https://raw.githubusercontent.com/ErTev/ErTev/main/assets/news.gif" width="100%" alt="Turkish Fake News Detection — Türkçe haber sınıflandırma" /></a>
 
-<a href="https://github.com/ErTev/Kutuphane-Masa-Takip-Sistemi"><img src="assets/library.gif" width="100%" alt="Kütüphane Masa Takip Sistemi — QR kodlu masa rezervasyonu" /></a>
+<a href="https://github.com/ErTev/Kutuphane-Masa-Takip-Sistemi"><img src="https://raw.githubusercontent.com/ErTev/ErTev/main/assets/library.gif" width="100%" alt="Kütüphane Masa Takip Sistemi — QR kodlu masa rezervasyonu" /></a>
 
-<a href="https://github.com/ErTev/CampuSupport"><img src="assets/support.gif" width="100%" alt="CampuSupport — Kampüs destek talepleri" /></a>
+<a href="https://github.com/ErTev/CampuSupport"><img src="https://raw.githubusercontent.com/ErTev/ErTev/main/assets/support.gif" width="100%" alt="CampuSupport — Kampüs destek talepleri" /></a>
 
-## <img src="assets/section-other.gif" width="100%" alt="Diğer Projeler ve Çalışmalar / Other Projects & Work" />
+## <img src="https://raw.githubusercontent.com/ErTev/ErTev/main/assets/section-other.gif" width="100%" alt="Diğer Projeler ve Çalışmalar / Other Projects & Work" />
 
 <div align="center">
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/ErTev/.Net-ile-gelistirilmis-SQL-destekli-Randevu-YonetimSistemi"><img src="assets/clinic.gif" width="100%" alt="Randevu Yönetim Sistemi — Diş kliniği yönetimi" /></a></td>
-    <td width="50%"><a href="https://github.com/ErTev/AkilliTrafikveAracTakipSistemi"><img src="assets/traffic.gif" width="100%" alt="Akıllı Trafik ve Araç Takip Sistemi — Akıllı ulaşım uygulaması" /></a></td>
+    <td width="50%"><a href="https://github.com/ErTev/.Net-ile-gelistirilmis-SQL-destekli-Randevu-YonetimSistemi"><img src="https://raw.githubusercontent.com/ErTev/ErTev/main/assets/clinic.gif" width="100%" alt="Randevu Yönetim Sistemi — Diş kliniği yönetimi" /></a></td>
+    <td width="50%"><a href="https://github.com/ErTev/AkilliTrafikveAracTakipSistemi"><img src="https://raw.githubusercontent.com/ErTev/ErTev/main/assets/traffic.gif" width="100%" alt="Akıllı Trafik ve Araç Takip Sistemi — Akıllı ulaşım uygulaması" /></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/ErTev/SigaraDedector"><img src="assets/smoke.gif" width="100%" alt="Sigara Tespit Sistemi — Sigara tespitine yönelik proje" /></a></td>
-    <td width="50%"><a href="https://github.com/ErTev/Arac-Takip-Otomaston-Sistemi"><img src="assets/vehicle.gif" width="100%" alt="Araç Takip Otomasyon Sistemi — Araç kayıt ve takip uygulaması" /></a></td>
+    <td width="50%"><a href="https://github.com/ErTev/SigaraDedector"><img src="https://raw.githubusercontent.com/ErTev/ErTev/main/assets/smoke.gif" width="100%" alt="Sigara Tespit Sistemi — Sigara tespitine yönelik proje" /></a></td>
+    <td width="50%"><a href="https://github.com/ErTev/Arac-Takip-Otomaston-Sistemi"><img src="https://raw.githubusercontent.com/ErTev/ErTev/main/assets/vehicle.gif" width="100%" alt="Araç Takip Otomasyon Sistemi — Araç kayıt ve takip uygulaması" /></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/ErTev/.net-ile-Ogrenci-Kayit-Sistemi"><img src="assets/student.gif" width="100%" alt="Öğrenci Kayıt Sistemi — Öğrenci kayıt işlemleri" /></a></td>
-    <td width="50%"><a href="https://github.com/ErTev/Ogrenci-Otomasyon-Sistemleri-1-ve-2-Geli-im-a-amas-"><img src="assets/automation.gif" width="100%" alt="Öğrenci Otomasyon Sistemleri — Öğrenci otomasyonu geliştirme" /></a></td>
+    <td width="50%"><a href="https://github.com/ErTev/.net-ile-Ogrenci-Kayit-Sistemi"><img src="https://raw.githubusercontent.com/ErTev/ErTev/main/assets/student.gif" width="100%" alt="Öğrenci Kayıt Sistemi — Öğrenci kayıt işlemleri" /></a></td>
+    <td width="50%"><a href="https://github.com/ErTev/Ogrenci-Otomasyon-Sistemleri-1-ve-2-Geli-im-a-amas-"><img src="https://raw.githubusercontent.com/ErTev/ErTev/main/assets/automation.gif" width="100%" alt="Öğrenci Otomasyon Sistemleri — Öğrenci otomasyonu geliştirme" /></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/ErTev/WebTabanliProgramlama"><img src="assets/web.gif" width="100%" alt="Web Tabanlı Programlama — Web programlama çalışmaları" /></a></td>
-    <td width="50%"><a href="https://github.com/ErTev/WebTabanl-Programlama-ODEV1"><img src="assets/web1.gif" width="100%" alt="Web Programlama Ödev 1 — Web geliştirme çalışması" /></a></td>
+    <td width="50%"><a href="https://github.com/ErTev/WebTabanliProgramlama"><img src="https://raw.githubusercontent.com/ErTev/ErTev/main/assets/web.gif" width="100%" alt="Web Tabanlı Programlama — Web programlama çalışmaları" /></a></td>
+    <td width="50%"><a href="https://github.com/ErTev/WebTabanl-Programlama-ODEV1"><img src="https://raw.githubusercontent.com/ErTev/ErTev/main/assets/web1.gif" width="100%" alt="Web Programlama Ödev 1 — Web geliştirme çalışması" /></a></td>
   </tr>
 </table>
 </div>
+
 ---
 
-## <img src="assets/section-stats.gif" width="100%" alt="GitHub İstatistikleri / GitHub Statistics" />
+## <img src="https://raw.githubusercontent.com/ErTev/ErTev/main/assets/section-stats.gif" width="100%" alt="GitHub İstatistikleri / GitHub Statistics" />
 
 <div align="center">
 
@@ -108,6 +109,6 @@
 
 <div align="center">
 
-<img width="100%" src="assets/footer.gif" alt="Her yeni proje, öğrenmek için yeni bir fırsat. / Every new project is a new opportunity to learn." />
+<img width="100%" src="https://raw.githubusercontent.com/ErTev/ErTev/main/assets/footer.gif" alt="Her yeni proje, öğrenmek için yeni bir fırsat. / Every new project is a new opportunity to learn." />
 
 </div>
