@@ -89,26 +89,20 @@ My AI projects focus on object detection, automatic number plate recognition, fa
 
 <table>
 <tr>
-<th align="center" width="50%">Yıldız ve Commit<br/>Stars &amp; Commits</th>
-<th align="center" width="50%">Toplam Katkı<br/>Total Contributions</th>
+<th width="33%" align="center">Toplam Katkı / Contributions</th>
+<th width="33%" align="center">Açık Commit / Public Commits</th>
+<th width="33%" align="center">Yıldız / Stars</th>
 </tr>
 <tr>
-<td align="center" width="50%">
-<a href="https://github.com/ErTev"><img src="https://github-readme-stats.vercel.app/api?username=ErTev&amp;show_icons=true&amp;hide=prs,issues,contribs&amp;hide_rank=true&amp;hide_title=true&amp;theme=transparent&amp;hide_border=true&amp;text_color=777777&amp;icon_color=0891b2&amp;disable_animations=true&amp;card_width=320" width="100%" alt="Güncel yıldız ve commit sayısı / Live stars and commits" /></a>
-</td>
-<td align="center" width="50%">
-<a href="https://github.com/ErTev"><img src="https://streak-stats.demolab.com?user=ErTev&amp;hide_current_streak=true&amp;hide_longest_streak=true&amp;hide_border=true&amp;background=00000000&amp;sideNums=777777&amp;sideLabels=777777&amp;dates=777777&amp;card_width=300&amp;disable_animations=true" width="100%" alt="Güncel toplam katkı / Live total contributions" /></a>
-</td>
-</tr>
-<tr>
-<th colspan="2" align="center">Diller / Languages</th>
-</tr>
-<tr>
-<td colspan="2" align="center">
-<a href="https://github.com/ErTev?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ErTev&amp;layout=compact&amp;langs_count=4&amp;hide_title=true&amp;hide_border=true&amp;theme=transparent&amp;text_color=777777&amp;disable_animations=true&amp;card_width=440" width="70%" alt="Güncel dil dağılımı / Live language distribution" /></a>
-</td>
+<td align="center"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fstreak-stats.demolab.com%2F%3Fuser%3DErTev%26type%3Djson&amp;query=%24.totalContributions&amp;label=&amp;style=for-the-badge&amp;color=087f5b&amp;cacheSeconds=3600" height="34" alt="Canlı toplam katkı / Live contributions" /></td>
+<td align="center"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fcommits%3Fq%3Dauthor%253AErTev%26per_page%3D1&amp;query=%24.total_count&amp;label=&amp;style=for-the-badge&amp;color=1d4ed8&amp;cacheSeconds=3600" height="34" alt="Herkese açık commit / Public commits" /></td>
+<td align="center"><img src="https://img.shields.io/github/stars/ErTev?affiliations=OWNER&amp;style=for-the-badge&amp;label=&amp;color=a16207&amp;cacheSeconds=3600" height="34" alt="Canlı yıldız sayısı / Live stars" /></td>
 </tr>
 </table>
+
+**Diller / Languages**
+
+<a href="https://github.com/ErTev?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ErTev&amp;layout=compact&amp;langs_count=4&amp;hide_title=true&amp;hide_border=true&amp;bg_color=17212b&amp;text_color=f1f5f9&amp;disable_animations=true&amp;card_width=440" width="440" alt="Canlı dil dağılımı / Live language distribution" /></a>
 
 <sub>Canlı GitHub verileri / Live GitHub statistics</sub>
 
