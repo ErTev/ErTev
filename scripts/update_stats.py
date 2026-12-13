@@ -65,7 +65,7 @@ def ztime(value):return value.isoformat(timespec='seconds').replace('+00:00','Z'
 def collect():
  now=dt.datetime.now(dt.timezone.utc)
  start=now-dt.timedelta(days=365)
- q='''query($login:String!,$from:DateTime!,$to:DateTime!){user(login:$login){createdAt pullRequests{totalCount} issues{totalCount} repositories(first:100,privacy:PUBLIC,ownerAffiliations:OWNER){nodes{nameWithOwner isFork stargazerCount languages(first:100,orderBy:{field:SIZE,direction:DESC}){edges{size node{name}}}}} contributionsCollection(from:$from,to:$to){totalCommitContributions commitContributionsByRepository(maxRepositories:100){repository{nameWithOwner}}}}}'''
+ q='''query($login:String!,$from:DateTime!,$to:DateTime!){user(login:$login){createdAt repositories(first:100,privacy:PUBLIC,ownerAffiliations:OWNER){nodes{nameWithOwner isFork stargazerCount languages(first:100,orderBy:{field:SIZE,direction:DESC}){edges{size node{name}}}}} contributionsCollection(from:$from,to:$to){totalCommitContributions}}}'''
  user=gql(q,{'login':USER,'from':ztime(start),'to':ztime(now)})
  repos=user['repositories']['nodes'];counts=defaultdict(int)
  for r in repos:
@@ -73,7 +73,6 @@ def collect():
   for e in r['languages']['edges']:counts[e['node']['name']]+=e['size']
  denom=sum(counts.values())
  languages=[(name,100*size/denom) for name,size in sorted(counts.items(),key=lambda v:v[1],reverse=True)[:8]] if denom else []
- other=sum(not x['repository']['nameWithOwner'].lower().startswith(USER.lower()+'/') for x in user['contributionsCollection']['commitContributionsByRepository'])
  year=int(user['createdAt'][:4]);days={}
  q2='''query($login:String!,$from:DateTime!,$to:DateTime!){user(login:$login){contributionsCollection(from:$from,to:$to){contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}'''
  for y in range(year,now.year+1):
@@ -92,7 +91,7 @@ def collect():
  if days.get(d,0)==0:d-=dt.timedelta(days=1)
  current=0
  while days.get(d,0)>0:current+=1;d-=dt.timedelta(days=1)
- return {'stars':sum(r['stargazerCount'] for r in repos if not r['isFork']),'commits':user['contributionsCollection']['totalCommitContributions'],'prs':user['pullRequests']['totalCount'],'issues':user['issues']['totalCount'],'other':other,'languages':languages,'total':sum(days.values()),'current':current,'longest':longest,'date':now.date().isoformat()}
+ return {'stars':sum(r['stargazerCount'] for r in repos if not r['isFork']),'commits':user['contributionsCollection']['totalCommitContributions'],'languages':languages,'total':sum(days.values()),'current':current,'longest':longest,'date':now.date().isoformat()}
 if __name__=='__main__':
  if '--snapshot' in sys.argv:
   # User-supplied GitHub screenshot, 13 Dec 2026. No fabricated values.
@@ -100,12 +99,35 @@ if __name__=='__main__':
  else:data=collect()
  
  def md(data):
-  rows=['### Genel Bakış / Overview','','| Ölçüt / Metric | Değer / Value |','|:--|--:|']
-  for tr,en,k in [('Toplam Yıldız','Total Stars','stars'),('Commit (Son 12 Ay)','Commits (Last 12 Months)','commits'),('Toplam PR','Total Pull Requests','prs'),('Toplam Issue','Total Issues','issues'),('Diğer Depolara Katkı','Other Repositories Contributed To','other')]:
-   rows.append(f'| {tr} / {en} | **{data[k]}** |')
-  rows+=['','### Diller / Languages','','| Dil / Language | Oran / Share |','|:--|--:|']
-  for name,pct in data['languages']:rows.append(f'| {name.replace("|"," ")} | {pct:.2f}% |')
-  rows+=['','### Katkı Serisi / Contribution Streak','','| Toplam Katkı / Total Contributions | Güncel Seri / Current Streak | En Uzun Seri / Longest Streak |','|:--:|:--:|:--:|',f'| **{data["total"]}** | **{data["current"]}** | **{data["longest"]}** |','',f'*Güncelleme / Updated: {data["date"]}*']
+  # Keep the native README layout compact and compatible with every GitHub theme.
+  top=data['languages'][:3]
+  other=max(0.0,100-sum(p for _,p in top)) if top else 0.0
+  languages=top+([('Diğer / Other',other)] if other>=0.005 else [])
+  colors=['#3776ab','#e34f26','#a855f7','#94a3b8']
+  dots=['🔵','🟠','🟣','⚪']
+  if languages:
+   parts=[]
+   x=0
+   for i,(name,pct) in enumerate(languages):
+    width=1000-x if i==len(languages)-1 else round(pct*10,3)
+    parts.append(f'<rect x="{x}" width="{width}" height="12" fill="{colors[i]}"/>')
+    x+=width
+   svg='<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="12" viewBox="0 0 1000 12"><defs><clipPath id="r"><rect width="1000" height="12" rx="6"/></clipPath></defs><g clip-path="url(#r)">'+''.join(parts)+'</g></svg>'
+  else:
+   svg='<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="12"><rect width="1000" height="12" rx="6" fill="#94a3b8"/></svg>'
+  (ROOT/'assets'/'stats-languages.svg').write_text(svg,encoding='utf-8')
+  rows=[
+   '<div align="center">','',
+   '<table><tr>',
+   f'<td align="center" width="33%"><strong>{data["total"]}</strong><br/>Katkı / Contributions</td>',
+   f'<td align="center" width="33%"><strong>{data["commits"]}</strong><br/>Commit (12 ay / months)</td>',
+   f'<td align="center" width="33%"><strong>{data["stars"]}</strong><br/>Yıldız / Stars</td>',
+   '</tr></table>','</div>','',
+   '**Diller / Languages**','',
+   '<img src="https://raw.githubusercontent.com/ErTev/ErTev/main/assets/stats-languages.svg" width="100%" alt="Dil dağılımı / Language distribution" />','',
+   ' · '.join(f'{dots[i]} **{name}** {pct:.2f}%' for i,(name,pct) in enumerate(languages)) if languages else 'Veri yok / No data','',
+   f'<sub>Güncelleme / Updated: {data["date"]}</sub>'
+  ]
   return "\n".join(rows)
  readme=ROOT/'README.md'
  old=readme.read_text(encoding='utf-8')

@@ -13,6 +13,7 @@
 <img src="https://raw.githubusercontent.com/ErTev/ErTev/main/assets/typing-native.gif" width="65%" alt="Türkçe ve İngilizce hareketli yazılar / Bilingual animated interests" />
 
 <a href="https://github.com/ErTev?tab=repositories"><img src="https://img.shields.io/badge/PROJELER%20%2F%20PROJECTS-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Projeler / Projects" /></a>
+<a href="https://www.linkedin.com/in/ertu%C4%9Frul-evliyao%C4%9Flu/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
 **14 PROJE / PROJECTS · AI & COMPUTER VISION · WEB & MOBILE · BACKEND & API**
 
@@ -84,36 +85,34 @@ My AI projects focus on object detection, automatic number plate recognition, fa
 
 <!-- STATS_START -->
 
-### Genel Bakış / Overview
+<div align="center">
 
-| Ölçüt / Metric | Değer / Value |
-|:--|--:|
-| Toplam Yıldız / Total Stars | **3** |
-| Commit (Son 12 Ay) / Commits (Last 12 Months) | **36** |
-| Toplam PR / Total Pull Requests | **1** |
-| Toplam Issue / Total Issues | **0** |
-| Diğer Depolara Katkı / Other Repositories Contributed To | **0** |
+<table>
+<tr>
+<th align="center" width="50%">Yıldız ve Commit<br/>Stars &amp; Commits</th>
+<th align="center" width="50%">Toplam Katkı<br/>Total Contributions</th>
+</tr>
+<tr>
+<td align="center" width="50%">
+<a href="https://github.com/ErTev"><img src="https://github-readme-stats.vercel.app/api?username=ErTev&amp;show_icons=true&amp;hide=prs,issues,contribs&amp;hide_rank=true&amp;hide_title=true&amp;theme=transparent&amp;hide_border=true&amp;text_color=777777&amp;icon_color=0891b2&amp;disable_animations=true&amp;card_width=320" width="100%" alt="Güncel yıldız ve commit sayısı / Live stars and commits" /></a>
+</td>
+<td align="center" width="50%">
+<a href="https://github.com/ErTev"><img src="https://streak-stats.demolab.com?user=ErTev&amp;hide_current_streak=true&amp;hide_longest_streak=true&amp;hide_border=true&amp;background=00000000&amp;sideNums=777777&amp;sideLabels=777777&amp;dates=777777&amp;card_width=300&amp;disable_animations=true" width="100%" alt="Güncel toplam katkı / Live total contributions" /></a>
+</td>
+</tr>
+<tr>
+<th colspan="2" align="center">Diller / Languages</th>
+</tr>
+<tr>
+<td colspan="2" align="center">
+<a href="https://github.com/ErTev?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ErTev&amp;layout=compact&amp;langs_count=4&amp;hide_title=true&amp;hide_border=true&amp;theme=transparent&amp;text_color=777777&amp;disable_animations=true&amp;card_width=440" width="70%" alt="Güncel dil dağılımı / Live language distribution" /></a>
+</td>
+</tr>
+</table>
 
-### Diller / Languages
+<sub>Canlı GitHub verileri / Live GitHub statistics</sub>
 
-| Dil / Language | Oran / Share |
-|:--|--:|
-| Python | 72.00% |
-| HTML | 22.95% |
-| Jupyter Notebook | 1.99% |
-| Tcl | 1.10% |
-| C | 0.92% |
-| C++ | 0.57% |
-| JavaScript | 0.30% |
-| Cython | 0.19% |
-
-### Katkı Serisi / Contribution Streak
-
-| Toplam Katkı / Total Contributions | Güncel Seri / Current Streak | En Uzun Seri / Longest Streak |
-|:--:|:--:|:--:|
-| **72** | **1** | **2** |
-
-*Güncelleme / Updated: 2026-12-13*
+</div>
 
 <!-- STATS_END -->
 
