@@ -45,6 +45,16 @@ def render(data):
  s.append(t(550,551,'Güncelleme / Updated: '+data['date'],14,'#94a3b8',500,'middle'))
  s.append('</svg>')
  return ''.join(s)
+def light_theme(svg):
+ replacements={
+  '#111827':'#f8fafc','#334155':'#cbd5e1','#243245':'#e2e8f0',
+  '#e2e8f0':'#1e293b','#6ee7b7':'#047857','#d8b4fe':'#6d28d9',
+  '#a5f3fc':'#0369a1','#94a3b8':'#475569','#67e8f9':'#0369a1',
+  '#60a5fa':'#2563eb','#fb923c':'#c2410c','#a78bfa':'#7c3aed',
+  '#fbbf24':'#a16207','#c084fc':'#7e22ce','#22d3ee':'#087e99',
+  '#34d399':'#047857'}
+ import re
+ return re.sub(r'#[0-9a-fA-F]{6}',lambda m:replacements.get(m.group(),m.group()),svg)
 def gql(query,variables):
  token=os.environ['GH_TOKEN']
  req=urllib.request.Request('https://api.github.com/graphql',data=json.dumps({'query':query,'variables':variables}).encode(),headers={'Authorization':'Bearer '+token,'Content-Type':'application/json','User-Agent':'ErTev-portfolio-stats'})
@@ -88,4 +98,4 @@ if __name__=='__main__':
   # User-supplied GitHub screenshot, 13 Dec 2026. No fabricated values.
   data={'stars':3,'commits':36,'prs':1,'issues':0,'other':0,'languages':[('Python',72.00),('HTML',22.95),('Jupyter Notebook',1.99),('Tcl',1.10),('C',.92),('C++',.57),('JavaScript',.30),('Cython',.19)],'total':72,'current':1,'longest':2,'date':'2026-12-13'}
  else:data=collect()
- (ROOT/'assets'/'stats-bilingual.svg').write_text(render(data),encoding='utf-8')
+ (ROOT/'assets'/'stats-bilingual-universal.svg').write_text(light_theme(render(data)),encoding='utf-8')
