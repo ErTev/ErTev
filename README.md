@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="assets/header.gif" width="100%" alt="ErTev — Software Developer" />
+<img src="assets/header.gif" width="100%" alt="ErTev — Yazılım Geliştirici / Software Developer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=22D3EE&center=true&vCenter=true&width=540&lines=Building+Software+Solutions;Developing+Web+and+Mobile+Apps;Exploring+Artificial+Intelligence" alt="Animated interests" />
+<img src="assets/typing-bilingual.gif" width="75%" alt="Türkçe ve İngilizce animasyonlu yazı / Animated interests" />
 
-<a href="https://github.com/ErTev?tab=repositories"><img src="https://img.shields.io/badge/PROJELERİM-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Projelerim" /></a>
+<a href="https://github.com/ErTev?tab=repositories"><img src="https://img.shields.io/badge/PROJELER%20%2F%20PROJECTS-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Projelerim" /></a>
 <img src="https://komarev.com/ghpvc/?username=ErTev&color=0891b2&style=for-the-badge&label=PROFILE+VIEWS" alt="Profil görüntülenmeleri" />
 
 </div>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/14-PROJE-22d3ee?style=for-the-badge" alt="14 proje" />
+<img src="https://img.shields.io/badge/14-PROJELER%20%2F%20PROJECTS-22d3ee?style=for-the-badge" alt="14 proje" />
 <img src="https://img.shields.io/badge/AI-COMPUTER_VISION-a78bfa?style=for-the-badge" alt="Yapay zekâ ve bilgisayarlı görü" />
 <img src="https://img.shields.io/badge/WEB-MOBILE-34d399?style=for-the-badge" alt="Web ve mobil" />
 <img src="https://img.shields.io/badge/BACKEND-API-fbbf24?style=for-the-badge" alt="Backend ve API" />
@@ -20,15 +20,22 @@
 
 ---
 
-## 👨‍💻 Hakkımda
+## <img src="assets/section-about.gif" width="100%" alt="Hakkımda / About Me" />
 
-Ben **Ertuğrul EVLİYAOĞLU (ErTev)**. Yazılım geliştirme, yapay zekâ, görüntü işleme ve veri analizi alanlarında projeler geliştiriyorum. Web, mobil ve masaüstü uygulamalarında gerçek problemlere yönelik kullanıcı odaklı çözümler üretmeyi hedefliyorum.
+<div align="center">
+<img src="assets/about-panel.gif" width="100%" alt="Ertuğrul Evliyaoğlu — Backend, Web, Mobile, AI and Data Analysis" />
+</div>
 
-- Backend geliştirme, REST API ve veritabanı yönetimi
-- Web ve mobil uygulama geliştirme
-- Makine öğrenmesi, derin öğrenme, bilgisayarlı görü ve doğal dil işleme
+<details>
+<summary>Hakkımda / About Me</summary>
 
-## 🛠️ Teknolojiler ve Araçlar
+**TR:** Yazılım geliştirme, yapay zekâ, görüntü işleme ve veri analizi alanlarında projeler geliştiriyorum. Web, mobil ve masaüstü uygulamalarında gerçek problemlere yönelik kullanıcı odaklı çözümler üretmeyi hedefliyorum.
+
+**EN:** I develop projects in software engineering, artificial intelligence, computer vision and data analysis. My goal is to build user-focused solutions to real-world problems through web, mobile and desktop applications.
+
+</details>
+
+## <img src="assets/section-tech.gif" width="100%" alt="Teknolojiler ve Araçlar / Technologies & Tools" />
 
 <div align="center">
 
@@ -44,35 +51,32 @@ Ben **Ertuğrul EVLİYAOĞLU (ErTev)**. Yazılım geliştirme, yapay zekâ, gör
 
 ---
 
-## 🚀 Proje Vitrini
+## <img src="assets/section-projects.gif" width="100%" alt="Proje Vitrini / Project Showcase" />
 
-Her proje için özel hazırlanmış animasyonlu konsept görseller. Kartlara tıklayarak ilgili GitHub deposuna gidebilirsin.
+**TR:** Projeye gitmek için hareketli konsept görsellerine tıklayabilirsin.
+
+**EN:** Click the animated concept artwork to explore each project repository.
+
+<a href="https://github.com/ErTev/ANPR_Setup_v1.0.7-2"><img src="assets/anpr.gif" width="100%" alt="ANPR Plaka Tanıma Sistemi — Çevrimdışı Windows kurulum paketi" /></a>
+
+<a href="https://github.com/ErTev/YuzVerilerindenDuyguAnalizi"><img src="assets/emotion.gif" width="100%" alt="Yüz Verilerinden Duygu Analizi — Yüz ifadelerinde sınıflandırma" /></a>
+
+<a href="https://github.com/ErTev/TankTespitProjesi"><img src="assets/tank.gif" width="100%" alt="Tank Tespit Projesi — Görüntü işleme çalışması" /></a>
+
+<a href="https://github.com/ErTev/turkish-fake-news-detection"><img src="assets/news.gif" width="100%" alt="Turkish Fake News Detection — Türkçe haber sınıflandırma" /></a>
+
+<a href="https://github.com/ErTev/Kutuphane-Masa-Takip-Sistemi"><img src="assets/library.gif" width="100%" alt="Kütüphane Masa Takip Sistemi — QR kodlu masa rezervasyonu" /></a>
+
+<a href="https://github.com/ErTev/CampuSupport"><img src="assets/support.gif" width="100%" alt="CampuSupport — Kampüs destek talepleri" /></a>
+
+## <img src="assets/section-other.gif" width="100%" alt="Diğer Projeler ve Çalışmalar / Other Projects & Work" />
 
 <div align="center">
 <table>
-  <tr>
-    <td width="50%"><a href="https://github.com/ErTev/ANPR_Setup_v1.0.7-2"><img src="assets/anpr.gif" width="100%" alt="ANPR Plaka Tanıma Sistemi — Çevrimdışı Windows kurulum paketi" /></a></td>
-    <td width="50%"><a href="https://github.com/ErTev/YuzVerilerindenDuyguAnalizi"><img src="assets/emotion.gif" width="100%" alt="Yüz Verilerinden Duygu Analizi — Yüz ifadelerinde sınıflandırma" /></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/ErTev/TankTespitProjesi"><img src="assets/tank.gif" width="100%" alt="Tank Tespit Projesi — Görüntü işleme çalışması" /></a></td>
-    <td width="50%"><a href="https://github.com/ErTev/turkish-fake-news-detection"><img src="assets/news.gif" width="100%" alt="Turkish Fake News Detection — Türkçe haber sınıflandırma" /></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/ErTev/Kutuphane-Masa-Takip-Sistemi"><img src="assets/library.gif" width="100%" alt="Kütüphane Masa Takip Sistemi — QR kodlu masa rezervasyonu" /></a></td>
-    <td width="50%"><a href="https://github.com/ErTev/CampuSupport"><img src="assets/support.gif" width="100%" alt="CampuSupport — Kampüs destek talepleri" /></a></td>
-  </tr>
   <tr>
     <td width="50%"><a href="https://github.com/ErTev/.Net-ile-gelistirilmis-SQL-destekli-Randevu-YonetimSistemi"><img src="assets/clinic.gif" width="100%" alt="Randevu Yönetim Sistemi — Diş kliniği yönetimi" /></a></td>
     <td width="50%"><a href="https://github.com/ErTev/AkilliTrafikveAracTakipSistemi"><img src="assets/traffic.gif" width="100%" alt="Akıllı Trafik ve Araç Takip Sistemi — Akıllı ulaşım uygulaması" /></a></td>
   </tr>
-</table>
-</div>
-
-## 📁 Diğer Projeler ve Çalışmalar
-
-<div align="center">
-<table>
   <tr>
     <td width="50%"><a href="https://github.com/ErTev/SigaraDedector"><img src="assets/smoke.gif" width="100%" alt="Sigara Tespit Sistemi — Sigara tespitine yönelik proje" /></a></td>
     <td width="50%"><a href="https://github.com/ErTev/Arac-Takip-Otomaston-Sistemi"><img src="assets/vehicle.gif" width="100%" alt="Araç Takip Otomasyon Sistemi — Araç kayıt ve takip uygulaması" /></a></td>
@@ -87,22 +91,23 @@ Her proje için özel hazırlanmış animasyonlu konsept görseller. Kartlara t�
   </tr>
 </table>
 </div>
-
 ---
 
-## 📊 GitHub İstatistikleri
+## <img src="assets/section-stats.gif" width="100%" alt="GitHub İstatistikleri / GitHub Statistics" />
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=ErTev&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub istatistikleri" />
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ErTev&layout=compact&theme=tokyonight&hide_border=true" alt="En çok kullanılan diller" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ErTev&show_icons=true&hide_border=true&bg_color=132137&title_color=67e8f9&text_color=e2e8f0&icon_color=c084fc&ring_color=34d399&custom_title=GitHub%20Stats&card_width=420" alt="GitHub istatistikleri / GitHub Stats" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ErTev&layout=compact&hide_border=true&bg_color=251d3b&title_color=f3a3ff&text_color=e2e8f0&langs_count=8&card_width=420&custom_title=Languages" alt="En çok kullanılan diller / Most Used Languages" />
 
-<img width="72%" src="https://streak-stats.demolab.com?user=ErTev&theme=tokyonight&hide_border=true" alt="GitHub katkı serisi" />
+<br />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ErTev&theme=tokyo-night&hide_border=true&area=true" alt="GitHub aktivite grafiği" />
+<img width="100%" src="https://streak-stats.demolab.com?user=ErTev&hide_border=true&background=1b3040&ring=22d3ee&fire=fbbf24&currStreakNum=67e8f9&sideNums=c084fc&currStreakLabel=34d399&sideLabels=E2E8F0&dates=94a3b8&stroke=304962&card_width=830" alt="GitHub katkı serisi / Contribution Streak" />
 
-**Her yeni proje, öğrenmek için yeni bir fırsat.**
+</div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0891b2&height=100&section=footer" alt="" />
+<div align="center">
+
+<img width="100%" src="assets/footer.gif" alt="Her yeni proje, öğrenmek için yeni bir fırsat. / Every new project is a new opportunity to learn." />
 
 </div>
