@@ -98,4 +98,19 @@ if __name__=='__main__':
   # User-supplied GitHub screenshot, 13 Dec 2026. No fabricated values.
   data={'stars':3,'commits':36,'prs':1,'issues':0,'other':0,'languages':[('Python',72.00),('HTML',22.95),('Jupyter Notebook',1.99),('Tcl',1.10),('C',.92),('C++',.57),('JavaScript',.30),('Cython',.19)],'total':72,'current':1,'longest':2,'date':'2026-12-13'}
  else:data=collect()
- (ROOT/'assets'/'stats-bilingual-universal.svg').write_text(light_theme(render(data)),encoding='utf-8')
+ 
+ def md(data):
+  rows=['### Genel Bakış / Overview','','| Ölçüt / Metric | Değer / Value |','|:--|--:|']
+  for tr,en,k in [('Toplam Yıldız','Total Stars','stars'),('Commit (Son 12 Ay)','Commits (Last 12 Months)','commits'),('Toplam PR','Total Pull Requests','prs'),('Toplam Issue','Total Issues','issues'),('Diğer Depolara Katkı','Other Repositories Contributed To','other')]:
+   rows.append(f'| {tr} / {en} | **{data[k]}** |')
+  rows+=['','### Diller / Languages','','| Dil / Language | Oran / Share |','|:--|--:|']
+  for name,pct in data['languages']:rows.append(f'| {name.replace("|"," ")} | {pct:.2f}% |')
+  rows+=['','### Katkı Serisi / Contribution Streak','','| Toplam Katkı / Total Contributions | Güncel Seri / Current Streak | En Uzun Seri / Longest Streak |','|:--:|:--:|:--:|',f'| **{data["total"]}** | **{data["current"]}** | **{data["longest"]}** |','',f'*Güncelleme / Updated: {data["date"]}*']
+  return "\n".join(rows)
+ readme=ROOT/'README.md'
+ old=readme.read_text(encoding='utf-8')
+ a,b='<!-- STATS_START -->','<!-- STATS_END -->'
+ assert old.count(a)==old.count(b)==1
+ first,rest=old.split(a,1)
+ _,last=rest.split(b,1)
+ readme.write_text(first+a+'\n\n'+md(data)+'\n\n'+b+last,encoding='utf-8')
